@@ -1,0 +1,3 @@
+Name,Health,Speed,ContactDamage,Scale,Color
+Walker,100,200,10,1.0,Green
+Runner,50,400,5,0.7,Yellow
